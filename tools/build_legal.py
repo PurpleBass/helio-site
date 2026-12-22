@@ -9,11 +9,11 @@ SPRITE = SPRITE_SRC[s0:SPRITE_SRC.index("</svg>\n\n<header", s0) + len("</svg>")
 
 UI = {
     "en": dict(skip="Skip to content", nav=[("Features", "#features"), ("Pricing", "#pricing"), ("FAQ", "#faq")],
-               cta="Try free", other="Español", other_lang="es", home="", main="Main", foot="Footer",
+               cta="Get Helio", other="Español", other_lang="es", home="", main="Main", foot="Footer",
                links=[("privacy", "Privacy"), ("terms", "Terms"), ("support", "Support")],
                updated="Effective", toc="On this page"),
     "es": dict(skip="Saltar al contenido", nav=[("Funciones", "#funciones"), ("Planes", "#planes"), ("Preguntas", "#preguntas")],
-               cta="Prueba gratis", other="English", other_lang="en", home="es/", main="Principal", foot="Pie de página",
+               cta="Obtener Helio", other="English", other_lang="en", home="es/", main="Principal", foot="Pie de página",
                links=[("privacy", "Privacidad"), ("terms", "Términos"), ("support", "Soporte")],
                updated="Vigente desde", toc="En esta página"),
 }

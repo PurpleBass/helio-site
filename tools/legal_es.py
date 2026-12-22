@@ -1,7 +1,7 @@
-EFFECTIVE = "27 de noviembre de 2026"
+EFFECTIVE = "22 de diciembre de 2026"
 
 TERMS = """
-<div class="summary"><b>En resumen:</b> Helio es un punto de venta que usas en tus propios dispositivos Apple. Los datos de tu tienda son tuyos y se quedan en tu dispositivo. Para vender en tus tiendas necesitas una suscripción Lift, Float o Fly, que se compra y se administra en el App Store y se renueva automáticamente hasta que la canceles. Si dejas de pagar, puedes seguir abriendo y exportando todo. Los tickets no son comprobantes fiscales.</div>
+<div class="summary"><b>En resumen:</b> Helio es un punto de venta que usas en tus propios dispositivos Apple. Los datos de tu tienda son tuyos y se quedan en tu dispositivo, salvo que elijas Helio Cloud. Para vender no necesitas plan. Las suscripciones Float y Fly te dan más globos y Helio Cloud; se compran y se administran en el App Store y se renuevan automáticamente hasta que las canceles. Los tickets no son comprobantes fiscales.</div>
 
 <p>Estos Términos de Uso (los "Términos") regulan el uso de la app Helio (la "App"), sus servicios en línea y este sitio web, publicados por Harcode ("Harcode", "nosotros"). Al descargar o usar la App aceptas estos Términos y nuestro <a href="../privacy/">Aviso de Privacidad</a>. Si no estás de acuerdo, no uses la App.</p>
 
@@ -9,23 +9,24 @@ TERMS = """
 <p>Te otorgamos una licencia personal, no exclusiva, intransferible y revocable para usar la App en dispositivos Apple que sean tuyos o que controles, según las Reglas de Uso de los Términos de Servicio del App Store. Estos Términos complementan el <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Contrato de Licencia de Usuario Final de Aplicaciones con Licencia</a> de Apple (el "EULA Estándar"); si se contradicen, prevalecen estos Términos en la medida que lo permita la ley.</p>
 
 <h2 id="planes">2. Planes y suscripciones</h2>
-<p>Abrir, consultar y exportar tiendas siempre es gratis. Para vender en una tienda propia necesitas una de estas suscripciones de renovación automática, que se venden en el App Store de Apple:</p>
+<p>Usar Helio no requiere plan: puedes vender, y abrir, consultar y exportar tus tiendas, gratis. Algunas funciones gastan <b>globos</b>, que tu tanque hace solo: sin plan, 96 al día hasta 1,000. Estas suscripciones de renovación automática, que se venden en el App Store de Apple, te dan más:</p>
 <table>
 <thead><tr><th>Plan</th><th>Mensual</th><th>Anual</th></tr></thead>
 <tbody>
-<tr><td><b>Lift</b> — venta, catálogo, clientes, proveedores, historial de ventas, ticket digital</td><td>$49 MXN</td><td>$490 MXN</td></tr>
-<tr><td><b>Float</b> — Lift más pedidos guardados, tus métodos de pago, equipo, impresora térmica, tickets sin marca, asistente en el dispositivo</td><td>$149 MXN</td><td>$1,490 MXN</td></tr>
-<tr><td><b>Fly</b> — Float más inventario, análisis, crédito a clientes, cupones y lealtad, mapas y entregas</td><td>$299 MXN</td><td>$2,999 MXN</td></tr>
+<tr><td><b>Float</b> — 720 globos al día, tanque de hasta 25,000, 21,600 globos con el primer pago y 1 tienda en Helio Cloud</td><td>$299 MXN</td><td>$2,999 MXN</td></tr>
+<tr><td><b>Fly</b> — 1,440 globos al día, tanque de hasta 50,000, 43,200 globos con el primer pago y 3 tiendas en Helio Cloud</td><td>$499 MXN</td><td>$4,999 MXN</td></tr>
 </tbody>
 </table>
 <p>Los precios están en pesos mexicanos e incluyen los impuestos que cobra Apple; el precio en tu país es el que muestra la App antes de comprar. Lo que incluye cada plan aparece en la pantalla de planes de la App, que prevalece si difiere de esta página.</p>
 <ul>
-<li><b>Prueba gratis.</b> Los nuevos suscriptores pueden tener un mes de prueba gratis. Apple decide quién es elegible. Si no cancelas al menos 24 horas antes de que termine la prueba, la suscripción inicia y se cobra automáticamente.</li>
-<li><b>Cobro y renovación.</b> El pago se carga a tu Cuenta de Apple al confirmar la compra (o al terminar la prueba). La suscripción se renueva automáticamente por el mismo periodo y precio, salvo que desactives la renovación al menos 24 horas antes de que termine el periodo actual. La renovación se cobra dentro de las 24 horas previas al fin del periodo.</li>
+<li><b>Globos.</b> La App muestra cuántos globos cuesta cada acción. Una venta gasta 1 y nunca se detiene por falta de globos; una acción que cuesta más espera a que haya suficientes. El tanque deja de llenarse al llegar a su tope.</li>
+<li><b>Paquetes de globos.</b> Puedes comprar paquetes de 5,000 ($59 MXN), 15,000 ($149 MXN) o 50,000 ($499 MXN) en el App Store. Son compras únicas, no vencen y se gastan después de los que hizo tu tanque.</li>
+<li><b>Lift.</b> Lift ya no se vende. Quien todavía lo paga recibe lo que incluye Float, al precio que tenía.</li>
+<li><b>Cobro y renovación.</b> El pago se carga a tu Cuenta de Apple al confirmar la compra. La suscripción se renueva automáticamente por el mismo periodo y precio, salvo que desactives la renovación al menos 24 horas antes de que termine el periodo actual. La renovación se cobra dentro de las 24 horas previas al fin del periodo.</li>
 <li><b>Administrar y cancelar.</b> Puedes cambiar de plan o cancelar cuando quieras en Ajustes del dispositivo › [tu nombre] › Suscripciones. Al cancelar se detiene la siguiente renovación; conservas el plan hasta que termine el periodo ya pagado.</li>
 <li><b>Reembolsos.</b> Las compras las procesa Apple, no Harcode. Las solicitudes de reembolso las atiende Apple según sus políticas en <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. Esto no limita los derechos que te da la ley de protección al consumidor.</li>
 <li><b>Cambios de precio.</b> Si cambiamos el precio de una suscripción, Apple te avisará con anticipación como lo exigen sus reglas y, cuando se requiera, tendrás que aceptarlo antes de que aplique.</li>
-<li><b>Sin plan.</b> Si no tienes un plan activo, tus tiendas se abren en modo de solo lectura: puedes consultar y exportar toda su información, pero no registrar ventas nuevas. Nunca borramos tus datos porque termine una suscripción.</li>
+<li><b>Sin plan.</b> Si no tienes un plan activo, sigues vendiendo y usando Helio en tu dispositivo, y tu tanque se llena a la velocidad de no tener plan. Una tienda en Helio Cloud queda de solo lectura después de 7 días sin plan, hasta que lo renueves. Nunca borramos tus datos porque termine una suscripción.</li>
 <li><b>Miembros del equipo.</b> Unirse a la tienda de otra persona nunca requiere plan. El dueño de la tienda decide quién entra y qué puede hacer, y puede quitarle el acceso en cualquier momento.</li>
 </ul>
 
@@ -45,7 +46,7 @@ TERMS = """
 </ul>
 
 <h2 id="en-linea">6. Funciones en línea</h2>
-<p>Algunas funciones opcionales usan servicios en línea de Harcode o de terceros: documentos para firmar, cobros con tarjeta, avisos de pedidos nuevos y otras que podamos agregar (como canales de mensajería, tiendas en la nube, facturación o el asistente en la nube). Requieren internet y pueden cambiar, limitarse o dejar de ofrecerse. Las funciones marcadas como "Pronto" o que aún no están en la App no forman parte de lo que compras hasta que se publiquen.</p>
+<p>Algunas funciones opcionales usan servicios en línea de Harcode o de terceros: documentos para firmar, cobros con tarjeta, avisos de pedidos nuevos, Helio Cloud y otras que podamos agregar (como canales de mensajería, facturación o el asistente en la nube). Requieren internet y pueden cambiar, limitarse o dejar de ofrecerse. Las funciones marcadas como "Pronto" o que aún no están en la App no forman parte de lo que compras hasta que se publiquen.</p>
 <ul>
 <li><b>Firmas por link.</b> La App te permite mandar documentos para firma electrónica y guarda una constancia de cuándo y desde dónde se firmaron. Tú decides si una firma electrónica es adecuada y válida para cada documento y debes conservar la copia firmada.</li>
 <li><b>Asistente.</b> Las respuestas del asistente se generan automáticamente y pueden equivocarse. Verifica cifras como totales de ventas contra tus registros antes de tomar decisiones.</li>
@@ -174,19 +175,19 @@ SUPPORT = """
 
 <h2 id="preguntas">Preguntas frecuentes</h2>
 <div class="faq">
-<details><summary>¿Cómo empiezo el mes gratis?</summary><p>Crea o abre una tienda y toca el aviso amarillo en Vender, o entra a la pantalla de planes y elige Lift, Float o Fly. Apple decide quién es elegible para la prueba.</p></details>
+<details><summary>¿Necesito un plan?</summary><p>No. Puedes vender y usar Helio sin plan. Float y Fly llenan más rápido tu tanque de globos y traen Helio Cloud. Para tomar uno, abre Más, toca el contador de globos y elige Float o Fly.</p></details>
 <details><summary>¿Cómo cambio de plan o cancelo?</summary><p>Abre Ajustes del dispositivo › tu nombre › Suscripciones › Helio. Cancela al menos 24 horas antes de que termine el periodo para evitar el siguiente cobro; conservas tu plan hasta que termine lo ya pagado.</p></details>
 <details><summary>¿Cómo pido un reembolso?</summary><p>Las suscripciones las cobra Apple, así que el reembolso se pide a Apple en <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p></details>
 <details><summary>Cambié de teléfono. ¿Cómo recupero mi plan?</summary><p>Entra con la misma Cuenta de Apple y usa Restaurar compras en la pantalla de planes.</p></details>
-<details><summary>¿Qué pasa con mis tiendas si se acaba mi plan?</summary><p>Se abren en modo de solo lectura: puedes consultar y exportar todo, pero no registrar ventas nuevas hasta que elijas un plan otra vez.</p></details>
-<details><summary>¿Mis empleados necesitan plan?</summary><p>No. Unirse a la tienda de alguien más siempre es gratis. El dueño necesita Float o Fly para invitar personas.</p></details>
+<details><summary>¿Qué pasa con mis tiendas si se acaba mi plan?</summary><p>Sigues vendiendo en tu dispositivo y tu tanque se llena más lento. Una tienda en Helio Cloud solo se puede consultar después de 7 días sin plan, hasta que lo renueves.</p></details>
+<details><summary>¿Mis empleados necesitan plan?</summary><p>No. Unirse a la tienda de alguien más siempre es gratis, y el dueño no necesita plan para invitar personas.</p></details>
 <details><summary>Mi impresora Bluetooth no aparece.</summary><p>Revisa que la impresora esté encendida, con carga y sin conexión a otro dispositivo. Luego ve a Ajustes › Privacidad y seguridad › Bluetooth y permite Helio. Helio es compatible con impresoras térmicas ESC/POS; las impresoras AirPrint funcionan con la opción de imprimir de cualquier ticket.</p></details>
 <details><summary>El asistente dice que no está disponible.</summary><p>El asistente usa Apple Intelligence, que requiere un iPhone o iPad compatible con Apple Intelligence activado en Ajustes › Apple Intelligence y Siri. El modelo puede tardar en descargarse. El resto de Helio funciona sin él.</p></details>
 <details><summary>¿Dónde están mis datos? ¿Cómo los respaldo?</summary><p>Tu tienda es un solo archivo <code>.helio</code> en tu dispositivo. Para respaldarla o moverla, usa la opción de exportar/compartir tu tienda y guarda el archivo en Archivos, iCloud Drive, AirDrop o correo. Haz respaldos con regularidad: no podemos recuperar archivos perdidos.</p></details>
 <details><summary>No puedo abrir una tienda guardada en iCloud Drive.</summary><p>Abre la app Archivos y verifica que el archivo <code>.helio</code> esté descargado por completo (sin el ícono de nube) antes de abrirlo en Helio.</p></details>
 <details><summary>¿Los tickets de Helio son facturas?</summary><p>No. Los tickets son comprobantes de venta para tus clientes, no comprobantes fiscales (CFDI). Usa el servicio de facturación de tu proveedor para emitir facturas.</p></details>
-<details><summary>¿Helio cobra con tarjeta?</summary><p>Helio registra cómo se pagó cada venta (efectivo, tarjeta, transferencia y pagos divididos). Cobrar con tarjeta directo en el iPhone con Tap to Pay y links de pago, a través de tu propia cuenta de Stripe, llega pronto; mientras tanto usa tu terminal.</p></details>
-<details><summary>¿Cómo borro todos mis datos?</summary><p>Borra tu archivo de tienda desde Helio o la app Archivos, y las copias que hayas exportado. Al borrar la app se elimina todo lo que guarda en su carpeta. No guardamos datos de tu tienda; los documentos para firma se borran de nuestro servicio al recogerse y, a más tardar, en 30 días. Para cualquier otra cosa, escríbenos.</p></details>
+<details><summary>¿Helio cobra con tarjeta?</summary><p>Helio registra cómo se pagó cada venta (efectivo, tarjeta, transferencia y pagos divididos). También puedes cobrar con tarjeta directo en el iPhone con Tap to Pay, donde esté disponible, y con links de pago, a través de tu propia cuenta de Stripe. Se activa en Más › Pagos con tarjeta. Stripe cobra su comisión, más 1% de Helio.</p></details>
+<details><summary>¿Cómo borro todos mis datos?</summary><p>Borra tu archivo de tienda desde Helio o la app Archivos, y las copias que hayas exportado. Al borrar la app se elimina todo lo que guarda en su carpeta. Si tu tienda está en Helio Cloud, primero bájala a tu dispositivo: la copia del servidor se borra a los tres días, y sus respaldos en 30 días. Los documentos para firma se borran de nuestro servicio al recogerse y, a más tardar, en 30 días. Para cualquier otra cosa, escríbenos.</p></details>
 </div>
 
 <h2 id="requisitos">Requisitos</h2>

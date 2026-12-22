@@ -279,7 +279,7 @@ section.block { padding: 96px 0; }
 .plan li .tag { font-size: 11px; font-weight: 700; background: var(--yellow-soft); color: var(--ink); padding: 2px 7px; border-radius: 999px; margin-left: 4px; white-space: nowrap; }
 .plan .everything { font-weight: 700; font-size: 14px; color: var(--blue-deep); }
 .price-notes { margin-top: 30px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.price-notes div { display: flex; gap: 12px; align-items: flex-start; background: var(--paper); border: 1px dashed var(--line); border-radius: 18px; padding: 16px 18px; font-size: 15px; }
+.price-notes > div { display: flex; gap: 12px; align-items: flex-start; background: var(--paper); border: 1px dashed var(--line); border-radius: 18px; padding: 16px 18px; font-size: 15px; }
 .price-notes .icon { color: var(--blue); flex: none; }
 .price-notes b { display: block; }
 .price-notes span { color: var(--muted); }
