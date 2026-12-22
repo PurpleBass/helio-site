@@ -1,7 +1,7 @@
-EFFECTIVE = "November 27, 2026"
+EFFECTIVE = "December 22, 2026"
 
 TERMS = """
-<div class="summary"><b>In short:</b> Helio is a point of sale you use on your own Apple devices. Your store data is yours and stays on your device. Selling in your own stores needs a Lift, Float or Fly subscription, bought and managed through the App Store; it renews automatically until you cancel. If you stop paying you can still open and export everything. Receipts are not tax invoices.</div>
+<div class="summary"><b>In short:</b> Helio is a point of sale you use on your own Apple devices. Your store data is yours and stays on your device, unless you choose Helio Cloud. Selling needs no plan. The Float and Fly subscriptions give you more balloons and Helio Cloud; they are bought and managed through the App Store and renew automatically until you cancel. Receipts are not tax invoices.</div>
 
 <p>These Terms of Use (the "Terms") govern your use of the Helio app (the "App"), its online services and this website, published by Harcode ("Harcode", "we", "us"). By downloading or using the App you agree to these Terms and to our <a href="../privacy/">Privacy Policy</a>. If you do not agree, do not use the App.</p>
 
@@ -9,23 +9,24 @@ TERMS = """
 <p>We grant you a personal, non-exclusive, non-transferable, revocable license to use the App on Apple devices you own or control, as permitted by the Usage Rules of the App Store Terms of Service. These Terms supplement Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Licensed Application End User License Agreement</a> (the "Standard EULA"); where they conflict, these Terms apply to the extent permitted by law.</p>
 
 <h2 id="plans">2. Plans and subscriptions</h2>
-<p>Opening, viewing and exporting stores is always free. Selling in a store of your own requires one of these auto-renewable subscriptions, sold through Apple's App Store:</p>
+<p>Using Helio needs no plan: you can sell, and open, view and export your stores, for free. Some features spend <b>balloons</b>, which your tank makes by itself: with no plan, 96 a day up to 1,000. These auto-renewable subscriptions, sold through Apple's App Store, give you more:</p>
 <table>
 <thead><tr><th>Plan</th><th>Monthly</th><th>Yearly</th></tr></thead>
 <tbody>
-<tr><td><b>Lift</b> — selling, catalog, customers, suppliers, sales history, digital receipts</td><td>$49 MXN</td><td>$490 MXN</td></tr>
-<tr><td><b>Float</b> — Lift plus saved orders, your own payment methods, team, thermal printer, unbranded receipts, on-device assistant</td><td>$149 MXN</td><td>$1,490 MXN</td></tr>
-<tr><td><b>Fly</b> — Float plus inventory, analytics, customer credit, coupons and loyalty, maps and deliveries</td><td>$299 MXN</td><td>$2,999 MXN</td></tr>
+<tr><td><b>Float</b> — 720 balloons a day, a tank of up to 25,000, 21,600 balloons with the first payment and 1 store in Helio Cloud</td><td>$299 MXN</td><td>$2,999 MXN</td></tr>
+<tr><td><b>Fly</b> — 1,440 balloons a day, a tank of up to 50,000, 43,200 balloons with the first payment and 3 stores in Helio Cloud</td><td>$499 MXN</td><td>$4,999 MXN</td></tr>
 </tbody>
 </table>
 <p>Prices are shown in Mexican pesos and include the taxes Apple charges; the price in your country is the one shown in the App before you buy. What each plan includes is listed in the App's plans screen, which governs if it differs from this page.</p>
 <ul>
-<li><b>Free trial.</b> New subscribers may get a one-month free trial. Eligibility is decided by Apple. If you do not cancel at least 24 hours before the trial ends, the subscription starts and is charged automatically.</li>
-<li><b>Billing and renewal.</b> Payment is charged to your Apple Account when you confirm the purchase (or when the trial ends). The subscription renews automatically for the same period and price unless you turn off auto-renew at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends.</li>
+<li><b>Balloons.</b> Each action's cost in balloons is shown in the App. A sale spends 1 and never stops for lack of balloons; an action that costs more waits until there are enough. The tank stops filling when it reaches its limit.</li>
+<li><b>Balloon packs.</b> You can buy packs of 5,000 ($59 MXN), 15,000 ($149 MXN) or 50,000 ($499 MXN) through the App Store. They are one-time purchases, do not expire, and are spent after the ones your tank made.</li>
+<li><b>Lift.</b> Lift is no longer sold. Anyone who still pays for it gets what Float includes, at the price they had.</li>
+<li><b>Billing and renewal.</b> Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically for the same period and price unless you turn off auto-renew at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends.</li>
 <li><b>Managing and cancelling.</b> You can change plan or cancel at any time in your device's Settings › [your name] › Subscriptions. Cancelling stops the next renewal; you keep the plan until the end of the period already paid.</li>
 <li><b>Refunds.</b> Purchases are processed by Apple, not by Harcode. Refund requests are handled by Apple under its policies at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. This does not limit any right you have under consumer-protection law.</li>
 <li><b>Price changes.</b> If we change a subscription price, Apple will notify you in advance as its rules require, and where required you must agree before the new price applies.</li>
-<li><b>Without a plan.</b> When no plan is active, your own stores open in read-only mode: you can still view and export all their information, but you cannot record new sales. We never delete your data because a subscription ends.</li>
+<li><b>Without a plan.</b> When no plan is active, you keep selling and using Helio on your device, and your tank fills at the speed of having no plan. A store in Helio Cloud becomes read-only after 7 days without a plan, until you renew it. We never delete your data because a subscription ends.</li>
 <li><b>Team members.</b> Joining someone else's store as a team member never requires a plan. The store owner decides who can join and what they can do, and can remove them at any time.</li>
 </ul>
 
@@ -45,7 +46,7 @@ TERMS = """
 </ul>
 
 <h2 id="online">6. Online features</h2>
-<p>Some optional features use Harcode's online services or those of third parties: documents sent for signature, card payments, new-order notifications and other features we may add (such as messaging channels, cloud stores, invoicing or the cloud assistant). They require an internet connection and may change, be limited or be discontinued. Features labeled "Soon" or not yet available in the App are not part of what you buy until they are released.</p>
+<p>Some optional features use Harcode's online services or those of third parties: documents sent for signature, card payments, new-order notifications, Helio Cloud and other features we may add (such as messaging channels, invoicing or the cloud assistant). They require an internet connection and may change, be limited or be discontinued. Features labeled "Soon" or not yet available in the App are not part of what you buy until they are released.</p>
 <ul>
 <li><b>Signing by link.</b> The App lets you send documents to be signed electronically and keeps a record of when and from where they were signed. You are responsible for deciding whether an electronic signature is suitable and legally valid for each document and for keeping the signed copy.</li>
 <li><b>Assistant.</b> Assistant answers are generated automatically and can be wrong. Check figures such as sales totals against your records before relying on them.</li>
@@ -173,19 +174,19 @@ SUPPORT = """
 
 <h2 id="faq">Frequently asked questions</h2>
 <div class="faq">
-<details><summary>How do I start the free month?</summary><p>Create or open a store and tap the yellow banner on Sell, or go to the plans screen and choose Lift, Float or Fly. Trial eligibility is decided by Apple.</p></details>
+<details><summary>Do I need a plan?</summary><p>No. You can sell and use Helio without a plan. Float and Fly fill your balloon tank faster and bring Helio Cloud. To take one, open More, tap the balloon counter and choose Float or Fly.</p></details>
 <details><summary>How do I change plan or cancel?</summary><p>Open your device's Settings › your name › Subscriptions › Helio. Cancel at least 24 hours before the period ends to avoid the next charge; you keep your plan until the end of the paid period.</p></details>
 <details><summary>How do I get a refund?</summary><p>Subscriptions are billed by Apple, so refunds are requested from Apple at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p></details>
 <details><summary>I changed phones. How do I get my plan back?</summary><p>Sign in with the same Apple Account and use Restore purchases on the plans screen.</p></details>
-<details><summary>What happens to my stores if my plan ends?</summary><p>They open in read-only mode: you can view and export everything, but not record new sales until you choose a plan again.</p></details>
-<details><summary>Do my employees need a plan?</summary><p>No. Joining someone else's store is always free. The store owner needs Float or Fly to invite people.</p></details>
+<details><summary>What happens to my stores if my plan ends?</summary><p>You keep selling on your device and your tank fills more slowly. A store in Helio Cloud can only be viewed after 7 days without a plan, until you renew it.</p></details>
+<details><summary>Do my employees need a plan?</summary><p>No. Joining someone else's store is always free, and the owner needs no plan to invite people.</p></details>
 <details><summary>My Bluetooth printer doesn't show up.</summary><p>Make sure the printer is on, charged and not connected to another device. Then check Settings › Privacy &amp; Security › Bluetooth and allow Helio. Helio supports ESC/POS-compatible thermal printers; AirPrint printers work through the print option on any receipt.</p></details>
 <details><summary>The assistant says it isn't available.</summary><p>The assistant uses Apple Intelligence, which needs a compatible iPhone or iPad with Apple Intelligence turned on in Settings › Apple Intelligence &amp; Siri. The model may take some time to download. The rest of Helio works without it.</p></details>
 <details><summary>Where is my data? How do I back it up?</summary><p>Your store is a single <code>.helio</code> file on your device. To back it up or move it, use the export/share option for your store and save the file to Files, iCloud Drive, AirDrop or email. Keep regular backups — we cannot recover lost files.</p></details>
 <details><summary>I can't open a store saved in iCloud Drive.</summary><p>Open the Files app and make sure the <code>.helio</code> file is fully downloaded (no cloud icon) before opening it in Helio.</p></details>
 <details><summary>Are Helio receipts tax invoices?</summary><p>No. Receipts are sales tickets for your customers, not tax invoices (such as a CFDI in Mexico). Use your tax provider's invoicing service for fiscal invoices.</p></details>
-<details><summary>Can Helio charge cards?</summary><p>Helio records how each sale was paid (cash, card, transfer and split payments). Charging cards directly on the iPhone with Tap to Pay and payment links, through your own Stripe account, is coming soon; until then use your own card terminal.</p></details>
-<details><summary>How do I delete all my data?</summary><p>Delete your store file from Helio or the Files app, and any copies you exported. Deleting the app removes everything in its own folder. We hold none of your store data; documents sent for signature are deleted from our service once collected, and within 30 days at most. For anything else, write to us.</p></details>
+<details><summary>Can Helio charge cards?</summary><p>Helio records how each sale was paid (cash, card, transfer and split payments). You can also charge cards directly on the iPhone with Tap to Pay, where available, and with payment links, through your own Stripe account. Set it up in More › Card payments. Stripe charges its fee, plus 1% for Helio.</p></details>
+<details><summary>How do I delete all my data?</summary><p>Delete your store file from Helio or the Files app, and any copies you exported. Deleting the app removes everything in its own folder. If your store is in Helio Cloud, first bring it down to your device: the server's copy is deleted after three days, and its backups within 30 days. Documents sent for signature are deleted from our service once collected, and within 30 days at most. For anything else, write to us.</p></details>
 </div>
 
 <h2 id="requirements">Requirements</h2>
