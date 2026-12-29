@@ -1,4 +1,5 @@
 EFFECTIVE = "December 22, 2026"
+TERMS_EFFECTIVE = "December 29, 2026"
 
 TERMS = """
 <div class="summary"><b>In short:</b> Helio is a point of sale you use on your own Apple devices. Your store data is yours and stays on your device, unless you choose Helio Cloud. Selling needs no plan. The Float and Fly subscriptions give you more balloons and Helio Cloud; they are bought and managed through the App Store and renew automatically until you cancel. Receipts are not tax invoices.</div>
@@ -13,8 +14,8 @@ TERMS = """
 <table>
 <thead><tr><th>Plan</th><th>Monthly</th><th>Yearly</th></tr></thead>
 <tbody>
-<tr><td><b>Float</b> — 720 balloons a day, a tank of up to 25,000, 21,600 balloons with the first payment and 1 store in Helio Cloud</td><td>$299 MXN</td><td>$2,999 MXN</td></tr>
-<tr><td><b>Fly</b> — 1,440 balloons a day, a tank of up to 50,000, 43,200 balloons with the first payment and 3 stores in Helio Cloud</td><td>$499 MXN</td><td>$4,999 MXN</td></tr>
+<tr><td><b>Float</b> — 480 balloons a day, a tank of up to 5,000, 4,800 balloons with the first payment and 1 store in Helio Cloud</td><td>$299 MXN</td><td>$2,999 MXN</td></tr>
+<tr><td><b>Fly</b> — 1,440 balloons a day, a tank of up to 15,000, 14,400 balloons with the first payment and 3 stores in Helio Cloud</td><td>$499 MXN</td><td>$4,999 MXN</td></tr>
 </tbody>
 </table>
 <p>Prices are shown in Mexican pesos and include the taxes Apple charges; the price in your country is the one shown in the App before you buy. What each plan includes is listed in the App's plans screen, which governs if it differs from this page.</p>
@@ -205,7 +206,7 @@ SUPPORT = """
 """
 
 PAGES = [
-    dict(slug="terms", title="Terms of Use", kicker="Legal", effective=EFFECTIVE,
+    dict(slug="terms", title="Terms of Use", kicker="Legal", effective=TERMS_EFFECTIVE,
          desc="The terms that govern Helio, its subscriptions and online features.", body=TERMS),
     dict(slug="privacy", title="Privacy Policy", kicker="Legal", effective=EFFECTIVE,
          desc="How Helio handles information: no accounts, no tracking, your store stays on your device.", body=PRIVACY),

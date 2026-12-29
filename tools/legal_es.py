@@ -1,4 +1,5 @@
 EFFECTIVE = "22 de diciembre de 2026"
+TERMS_EFFECTIVE = "29 de diciembre de 2026"
 
 TERMS = """
 <div class="summary"><b>En resumen:</b> Helio es un punto de venta que usas en tus propios dispositivos Apple. Los datos de tu tienda son tuyos y se quedan en tu dispositivo, salvo que elijas Helio Cloud. Para vender no necesitas plan. Las suscripciones Float y Fly te dan más globos y Helio Cloud; se compran y se administran en el App Store y se renuevan automáticamente hasta que las canceles. Los tickets no son comprobantes fiscales.</div>
@@ -13,8 +14,8 @@ TERMS = """
 <table>
 <thead><tr><th>Plan</th><th>Mensual</th><th>Anual</th></tr></thead>
 <tbody>
-<tr><td><b>Float</b> — 720 globos al día, tanque de hasta 25,000, 21,600 globos con el primer pago y 1 tienda en Helio Cloud</td><td>$299 MXN</td><td>$2,999 MXN</td></tr>
-<tr><td><b>Fly</b> — 1,440 globos al día, tanque de hasta 50,000, 43,200 globos con el primer pago y 3 tiendas en Helio Cloud</td><td>$499 MXN</td><td>$4,999 MXN</td></tr>
+<tr><td><b>Float</b> — 480 globos al día, tanque de hasta 5,000, 4,800 globos con el primer pago y 1 tienda en Helio Cloud</td><td>$299 MXN</td><td>$2,999 MXN</td></tr>
+<tr><td><b>Fly</b> — 1,440 globos al día, tanque de hasta 15,000, 14,400 globos con el primer pago y 3 tiendas en Helio Cloud</td><td>$499 MXN</td><td>$4,999 MXN</td></tr>
 </tbody>
 </table>
 <p>Los precios están en pesos mexicanos e incluyen los impuestos que cobra Apple; el precio en tu país es el que muestra la App antes de comprar. Lo que incluye cada plan aparece en la pantalla de planes de la App, que prevalece si difiere de esta página.</p>
@@ -206,7 +207,7 @@ SUPPORT = """
 """
 
 PAGES = [
-    dict(slug="terms", title="Términos de Uso", kicker="Legal", effective=EFFECTIVE,
+    dict(slug="terms", title="Términos de Uso", kicker="Legal", effective=TERMS_EFFECTIVE,
          desc="Los términos que regulan Helio, sus suscripciones y funciones en línea.", body=TERMS),
     dict(slug="privacy", title="Aviso de Privacidad", kicker="Legal", effective=EFFECTIVE,
          desc="Cómo trata Helio la información: sin cuentas, sin rastreo, tu tienda se queda en tu dispositivo.", body=PRIVACY),
