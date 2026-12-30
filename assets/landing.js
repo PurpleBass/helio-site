@@ -1,6 +1,7 @@
 // Helio landing page behaviour. Works without it: every section is readable with JS off.
 
-// Paste the App Store link here once Helio is live; every "download" button picks it up.
+// The buttons in the HTML go to TestFlight while Apple reviews the app. Paste the App Store link
+// here once Helio is live: every "download" button picks it up and the TestFlight notes go away.
 const APP_STORE_URL = "";
 
 document.documentElement.classList.remove("no-js");
@@ -14,6 +15,8 @@ document.querySelectorAll("[data-download]").forEach((a) => {
     if (live) a.querySelector("[data-label]").textContent = live;
   }
 });
+
+if (APP_STORE_URL) document.querySelectorAll("[data-beta-note]").forEach((el) => el.remove());
 
 // Header border once the page scrolls
 const header = document.querySelector(".top");

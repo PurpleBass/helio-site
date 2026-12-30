@@ -298,6 +298,7 @@ section.block { padding: 96px 0; }
 .final { text-align: center; background: var(--blue); color: #fff; border-radius: 36px; padding: 72px 28px; position: relative; overflow: hidden; }
 .final h2 { color: #fff; max-width: 15em; margin: 0 auto; }
 .final p { color: rgba(255,255,255,.85); font-size: 19px; margin: 18px auto 30px; max-width: 34em; }
+.final .fine { font-size: 15px; margin: 22px auto 0; }
 .final .ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .final .btn-ghost { color: #fff; border-color: rgba(255,255,255,.4); }
 .final .btn-ghost:hover { border-color: #fff; }
